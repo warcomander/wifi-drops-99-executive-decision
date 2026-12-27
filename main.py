@@ -1,4 +1,4 @@
-"""Write the router's one-line excuse for dropping a download at 99%."""
+"""Write the router's one-line excuse for dropping the download at 99 percent."""
 
 import os
 from pathlib import Path
